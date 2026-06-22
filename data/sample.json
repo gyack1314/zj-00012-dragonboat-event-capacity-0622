@@ -1,0 +1,17 @@
+{
+  "project": "zj-00012-dragonboat-event-capacity",
+  "theme": "管理国内端午龙舟邀请赛的队伍、观众容量、江岸活动和安全预案。",
+  "starter": true,
+  "records": [
+    {
+      "id": "sample-001",
+      "name": "示例记录一",
+      "status": "pending"
+    },
+    {
+      "id": "sample-002",
+      "name": "示例记录二",
+      "status": "review"
+    }
+  ]
+}
